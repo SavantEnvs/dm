@@ -1,0 +1,2 @@
+# Host-side build output must not leak into the image (build.sh rebuilds it in place).
+build/

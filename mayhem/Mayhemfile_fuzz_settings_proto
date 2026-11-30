@@ -1,0 +1,11 @@
+project: savantenvs/dm
+target: fuzz_settings_proto
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_settings_proto/testsuite
+
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_settings_proto
+    libfuzzer: true
+    timeout: 5

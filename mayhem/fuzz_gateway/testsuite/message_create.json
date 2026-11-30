@@ -1,0 +1,1 @@
+{"op":0,"s":2,"t":"MESSAGE_CREATE","d":{"id":"600","channel_id":"300","guild_id":"200","author":{"id":"101","username":"friend","discriminator":"0","avatar":null},"content":"hi **there** <@100> https://x.y","timestamp":"2024-05-01T12:00:00.000000+00:00","edited_timestamp":null,"type":0,"mentions":[],"attachments":[],"embeds":[],"pinned":false}}

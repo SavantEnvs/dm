@@ -1,0 +1,1 @@
+{"op":0,"s":3,"t":"GUILD_CREATE","d":{"id":"201","name":"H","icon":null,"owner_id":"101","channels":[{"id":"301","type":4,"name":"cat","position":0},{"id":"302","type":0,"name":"chat","position":1,"parent_id":"301"}],"roles":[],"members":[{"user":{"id":"101","username":"friend"},"roles":[],"nick":"f"}]}}
